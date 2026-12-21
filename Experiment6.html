@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-commerce</title>
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+        }
+        #container{
+            border: 1px solid black;
+            padding: 20px;
+        }
+        #heading{
+            width: 100%;
+            height: 40px;
+            line-height: 40px;
+            margin: 0;
+            font-size: 24px;
+            color: white;
+            background-color: #333;
+            text-align: center;
+        }
+        #pants{
+            display: flex;
+            width: 100%;
+            height: 240px;
+            justify-content: center;
+            margin-top: 15px;
+        }
+        #pants img{
+            width: 490px;
+            height: 240px;
+            object-fit: cover;
+            background-color: #e5e5e5;
+        }
+        #Price{
+            width: 490px;
+            margin: 0 auto;
+        }
+        #Price p{
+            margin: 6px 0;
+        }
+        #cart{
+            width: 490px;
+            margin: 10px auto 0;
+        }
+    </style>
+</head>
+<body>
+    <div id="container">
+        <div>
+            <h1 id="heading" >ShopEasy</h1>
+        </div>
+        <div id="pants">
+            <img src="https://imgs.search.brave.com/04FDR6rb8FZ2BQlKLfQHdpOaYKc_szYNy0dpizMMrdw/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/YmV5b3Vycy5pbi9j/ZG4vc2hvcC9maWxl/cy9BcnRib2FyZDEy/XzNlNmM5Y2Y5LTgw/N2UtNDI3MS1iM2Ix/LTA1MGQ1N2Q4NGY4/OC5qcGc_dj0xNzc2/OTUxODM4JndpZHRo/PTEyMDA" alt="Classic Cotton T-Shirt">
+        </div>
+        <div id="Price">
+            <p><b>Classic Cotton T-Shirt</b></p>
+            <p style="font-size: 12px; color: #555;">Soft, breathable cotton. Regular fit. Available in multiple colors.</p>
+            <p><b>₹799</b> <s style="color: gray; font-size: 13px;">₹1,199</s></p>
+        </div>
+        <div id="cart">
+            <p style="text-align: center; color: white; background-color: #1a6fd8; padding: 12px 0; margin: 0; font-size: 14px;">Add to Cart</p>
+        </div>
+    </div>
+</body>
+</html>
