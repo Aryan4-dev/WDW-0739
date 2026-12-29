@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Responsive E-commerce Navbar</title>
+  <title>ShopEase</title>
   <style>
     * {
       margin: 0;
@@ -12,127 +12,127 @@
     }
 
     body {
-      font-family: Arial, sans-serif;
-      background: #fff;
-      color: #333;
+      font-family: "Times New Roman", serif;
+      padding: 8px;
     }
 
-    .navbar {
-      display: flex;
+    .page {
+      border: 2px solid #000;
+      min-height: calc(100vh - 16px);
+    }
+
+    nav {
+      display: grid;
+      grid-template-columns: 1fr auto 1fr;
       align-items: center;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 10px;
-      padding: 12px 20px;
-      background: #22303f;
-    }
-
-    .logo {
-      font-size: 18px;
-      font-weight: bold;
+      padding: 12px 16px;
+      background: #222;
       color: #fff;
-      letter-spacing: 0.5px;
     }
 
-    .nav-links {
-      display: flex;
-      align-items: center;
-      gap: 20px;
-      list-style: none;
-    }
-
-    .nav-links a {
-      font-size: 13px;
-      color: #d5dbe1;
+    nav a {
+      color: #fff;
       text-decoration: none;
     }
 
-    .nav-links a:hover {
-      color: #fff;
+    nav a:hover {
       text-decoration: underline;
     }
 
-    .nav-actions {
-      display: flex;
-      align-items: center;
-      gap: 14px;
-    }
-
-    .cart {
-      font-size: 13px;
-      color: #d5dbe1;
-      text-decoration: none;
-    }
-
-    .cart span {
-      background: #f0a500;
-      color: #22303f;
-      font-size: 11px;
-      font-weight: bold;
-      padding: 1px 6px;
-      border-radius: 10px;
-    }
-
-    .login {
-      font-size: 13px;
-      color: #22303f;
-      background: #fff;
-      padding: 5px 14px;
-      border-radius: 4px;
-      text-decoration: none;
-    }
-
-    .hero {
-      padding: 25px 20px;
-    }
-
-    .hero h1 {
+    .logo {
       font-size: 20px;
-      color: #22303f;
-      margin-bottom: 6px;
     }
 
-    .hero p {
-      font-size: 13px;
-      color: #777;
+    .menu,
+    .actions {
+      display: flex;
+      list-style: none;
+    }
+
+    .menu {
+      gap: 24px;
+    }
+
+    .actions {
+      justify-content: flex-end;
+      gap: 18px;
+      font-weight: bold;
     }
 
     @media (max-width: 700px) {
-      .navbar {
-        flex-direction: column;
-        align-items: flex-start;
+      nav {
+        grid-template-columns: 1fr;
+        justify-items: center;
+        gap: 10px;
       }
 
-      .nav-links {
+      .menu {
         flex-wrap: wrap;
-        gap: 12px;
+        justify-content: center;
+        gap: 14px;
+      }
+    }
+
+    @page {
+      size: A4 landscape;
+      margin: 10mm;
+    }
+
+    @media print {
+      * {
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+
+      body {
+        padding: 0;
+      }
+
+      .page {
+        min-height: 0;
+        height: 145mm;
+      }
+
+      footer {
+        break-inside: avoid;
       }
     }
   </style>
 </head>
 <body>
 
-  <nav class="navbar">
-    <div class="logo">ShopEase</div>
+  <div class="page">
+    <nav>
+      <h1 class="logo">ShopEase</h1>
 
-    <ul class="nav-links">
-      <li><a href="#">Home</a></li>
-      <li><a href="#">Products</a></li>
-      <li><a href="#">Categories</a></li>
-      <li><a href="#">Deals</a></li>
-      <li><a href="#">Contact</a></li>
-    </ul>
+      <ul class="menu">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Products</a></li>
+        <li><a href="#">Categories</a></li>
+        <li><a href="#">Deals</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
 
-    <div class="nav-actions">
-      <a class="cart" href="#">Cart <span>0</span></a>
-      <a class="login" href="#">Login</a>
-    </div>
-  </nav>
+      <div class="actions">
+        <a href="#">Cart &#128722;</a>
+        <a href="#">Login</a>
+      </div>
+    </nav>
 
-  <section class="hero">
-    <h1>Welcome to ShopEase!</h1>
-    <p>Your one-stop destination for all shopping needs.</p>
-  </section>
+    <main>
+      <h2>Welcome to ShopEase!</h2>
+      <p>Your one-stop destination for all shopping needs.</p>
+    </main>
+  </div>
+
+  <footer>
+    <br><hr><br>
+    <b>
+      Name-Aryan Raj<br>
+      Section-CSE 04<br>
+      Admission no.-2026B01010739
+    </b>
+  </footer>
 
 </body>
 </html>
