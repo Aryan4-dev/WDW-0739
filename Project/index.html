@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopEase</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="main">
+        <header id="header">
+            <h1 id="logo">ShopEase</h1>
+
+            <ul id="menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#products">Products</a></li>
+                <li><a href="#deals">Deals</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <div id="actions">
+                <a href="#products">Cart &#128722;</a>
+                <a href="#contact" id="login">Login</a>
+            </div>
+        </header>
+
+        <section id="home">
+            <h2>Welcome to ShopEase!</h2>
+            <p>Your one-stop destination for all shopping needs.</p>
+            <a href="#products" id="shopbtn">Shop Now</a>
+        </section>
+
+        <section id="products">
+            <h2>Our Products</h2>
+
+            <div class="grid">
+                <div class="card">
+                    <img src="https://cdn.dummyjson.com/product-images/laptops/apple-macbook-pro-14-inch-space-grey/thumbnail.webp" alt="Space grey laptop">
+                    <h3>MacBook Pro 14 Inch</h3>
+                    <p>Fast processor with a sharp display.</p>
+                    <p class="price">&#8377;1,29,999</p>
+                </div>
+
+                <div class="card">
+                    <img src="https://cdn.dummyjson.com/product-images/smartphones/iphone-13-pro/thumbnail.webp" alt="Smartphone">
+                    <h3>iPhone 13 Pro</h3>
+                    <p>Bright screen and a great camera.</p>
+                    <p class="price">&#8377;59,999</p>
+                </div>
+
+                <div class="card">
+                    <img src="https://cdn.dummyjson.com/product-images/mobile-accessories/apple-watch-series-4-gold/thumbnail.webp" alt="Gold smart watch">
+                    <h3>Apple Watch Series 4</h3>
+                    <p>Tracks your steps and your health.</p>
+                    <p class="price">&#8377;18,499</p>
+                </div>
+
+                <div class="card">
+                    <img src="https://cdn.dummyjson.com/product-images/mens-shoes/nike-air-jordan-1-red-and-black/thumbnail.webp" alt="Red and black sneakers">
+                    <h3>Air Jordan 1 Sneakers</h3>
+                    <p>Red and black, built for daily wear.</p>
+                    <p class="price">&#8377;8,999</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="deals">
+            <h2>Deal of the Day</h2>
+
+            <div id="deal">
+                <img src="https://cdn.dummyjson.com/product-images/laptops/apple-macbook-pro-14-inch-space-grey/thumbnail.webp" alt="Space grey laptop">
+                <div id="dealtext">
+                    <h3>MacBook Pro 14 Inch</h3>
+                    <p>Fast processor with a sharp display. Light enough to carry daily and strong enough for heavy work.</p>
+                    <p class="price">&#8377;1,29,999 <s>&#8377;1,49,999</s></p>
+                    <a href="#products" id="cartbtn">Add to Cart</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="offers">
+            <h2>Offers This Week</h2>
+
+            <div id="tablebox">
+                <table>
+                    <caption>Use these codes at checkout</caption>
+                    <thead>
+                        <tr>
+                            <th>Offer</th>
+                            <th>Minimum Order</th>
+                            <th>Code</th>
+                            <th>Valid Till</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>10% Off</td>
+                            <td>&#8377;999</td>
+                            <td>EASE10</td>
+                            <td>31 Dec 2026</td>
+                        </tr>
+                        <tr>
+                            <td>Free Delivery</td>
+                            <td>&#8377;499</td>
+                            <td>FREESHIP</td>
+                            <td>31 Dec 2026</td>
+                        </tr>
+                        <tr>
+                            <td>Buy 2 Get 1</td>
+                            <td>&#8377;1,499</td>
+                            <td>B2G1</td>
+                            <td>15 Jan 2027</td>
+                        </tr>
+                        <tr>
+                            <td>Flat &#8377;200 Off</td>
+                            <td>&#8377;1,999</td>
+                            <td>FLAT200</td>
+                            <td>31 Jan 2027</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2>Contact Us</h2>
+
+            <form action="">
+                <label for="fullname">Full Name:</label>
+                <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" placeholder="Enter valid email address" required>
+
+                <label for="mobile">Mobile Number:</label>
+                <input type="tel" id="mobile" name="mobile" placeholder="10-digit mobile" pattern="[0-9]{10}" required>
+
+                <label for="subject">Subject:</label>
+                <select id="subject" name="subject">
+                    <option value="">-Select Subject-</option>
+                    <option value="order">Order</option>
+                    <option value="delivery">Delivery</option>
+                    <option value="payment">Payment</option>
+                    <option value="other">Other</option>
+                </select>
+
+                <label for="message">Message:</label>
+                <textarea id="message" name="message" rows="4" placeholder="Write here..."></textarea>
+
+                <div id="btns">
+                    <button type="submit">Send</button>
+                    <button type="reset" id="reset">Reset</button>
+                </div>
+            </form>
+        </section>
+    </div>
+
+    <footer>
+        <br><hr><br>
+        <b>
+            Name-Aryan Raj<br>
+            Section-CSE 04<br>
+            Admission no.-2026B01010739
+        </b>
+    </footer>
+</body>
+</html>

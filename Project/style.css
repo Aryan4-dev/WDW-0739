@@ -1,0 +1,379 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #fff;
+    color: #333;
+}
+
+/* ---------- Header ---------- */
+
+#header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 14px 25px;
+    background: #222;
+    color: #fff;
+}
+
+#logo {
+    font-size: 22px;
+}
+
+#menu {
+    display: flex;
+    gap: 25px;
+    list-style: none;
+}
+
+#actions {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    font-weight: bold;
+}
+
+#header a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+#header a:hover {
+    text-decoration: underline;
+}
+
+#login {
+    background: #fff;
+    color: #222;
+    padding: 7px 18px;
+    border-radius: 4px;
+}
+
+#login:hover {
+    background: #f0c419;
+    text-decoration: none;
+}
+
+/* ---------- Hero ---------- */
+
+#home {
+    text-align: center;
+    padding: 70px 20px;
+    background: #f4f4f4;
+    border-bottom: 2px solid #222;
+}
+
+#home h2 {
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+#home p {
+    font-size: 16px;
+    color: #555;
+    margin-bottom: 25px;
+}
+
+#shopbtn {
+    display: inline-block;
+    padding: 11px 25px;
+    background: #1a6fd8;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 4px;
+}
+
+#shopbtn:hover {
+    background: #12539f;
+}
+
+/* ---------- Sections ---------- */
+
+section {
+    padding: 45px 20px;
+}
+
+section h2 {
+    text-align: center;
+    font-size: 24px;
+    margin-bottom: 25px;
+}
+
+/* ---------- Product Grid ---------- */
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.card {
+    padding: 12px;
+    text-align: center;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.12);
+}
+
+.card:hover {
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.22);
+}
+
+.card img {
+    max-width: 100%;
+    margin-bottom: 8px;
+}
+
+.card h3 {
+    font-size: 16px;
+    margin-bottom: 8px;
+}
+
+.card p {
+    font-size: 12px;
+    color: #666;
+    margin-bottom: 5px;
+}
+
+.card .price {
+    font-size: 14px;
+    font-weight: bold;
+    color: #222;
+}
+
+/* ---------- Deal of the Day ---------- */
+
+#deals {
+    background: #f4f4f4;
+}
+
+#deal {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 25px;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.12);
+}
+
+#deal img {
+    width: 220px;
+    max-width: 100%;
+}
+
+#deal h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+#deal p {
+    font-size: 14px;
+    color: #555;
+    line-height: 1.5;
+    margin-bottom: 12px;
+}
+
+#deal .price {
+    font-size: 20px;
+    font-weight: bold;
+    color: #222;
+}
+
+#deal s {
+    font-size: 13px;
+    font-weight: normal;
+    color: gray;
+    margin-left: 6px;
+}
+
+#cartbtn {
+    display: inline-block;
+    padding: 11px 25px;
+    background: #1a6fd8;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 4px;
+}
+
+#cartbtn:hover {
+    background: #12539f;
+}
+
+/* ---------- Offers Table ---------- */
+
+#tablebox {
+    overflow-x: auto;
+}
+
+#offers table {
+    width: 100%;
+    max-width: 800px;
+    margin: 0 auto;
+    border-collapse: collapse;
+}
+
+#offers caption {
+    font-size: 13px;
+    color: #666;
+    margin-bottom: 8px;
+}
+
+#offers th,
+#offers td {
+    border: 1px solid #999;
+    padding: 10px;
+    font-size: 14px;
+    text-align: center;
+}
+
+#offers th {
+    background: #222;
+    color: #fff;
+}
+
+#offers tbody tr:nth-child(even) {
+    background: #f4f4f4;
+}
+
+#offers tbody tr:hover {
+    background: #e8f0fb;
+}
+
+/* ---------- Contact Form ---------- */
+
+#contact {
+    background: #f4f4f4;
+}
+
+#contact form {
+    max-width: 500px;
+    margin: 0 auto;
+    padding: 25px;
+    background: #fff;
+    border: 2px solid #333;
+    border-radius: 8px;
+}
+
+#contact label {
+    display: block;
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+#contact input,
+#contact select,
+#contact textarea {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 15px;
+    border: 1px solid #999;
+    border-radius: 4px;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+}
+
+#contact textarea {
+    resize: vertical;
+}
+
+#btns {
+    text-align: center;
+}
+
+#btns button {
+    padding: 10px 25px;
+    margin: 0 6px;
+    border: none;
+    border-radius: 4px;
+    background: #1a6fd8;
+    color: #fff;
+    font-size: 14px;
+}
+
+#btns button:hover {
+    background: #12539f;
+}
+
+#btns #reset {
+    background: #777;
+}
+
+#btns #reset:hover {
+    background: #555;
+}
+
+/* ---------- Footer ---------- */
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #222;
+    color: #fff;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+footer hr {
+    width: 200px;
+    margin: 0 auto;
+    border: none;
+    border-top: 1px solid #666;
+}
+
+/* ---------- Responsive ---------- */
+
+@media (max-width: 1024px) {
+    .grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 700px) {
+    #header {
+        flex-direction: column;
+        text-align: center;
+        padding: 14px 10px;
+    }
+
+    #menu {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 14px;
+    }
+
+    #home {
+        padding: 50px 15px;
+    }
+
+    #home h2 {
+        font-size: 24px;
+    }
+
+    #deal {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+@media (max-width: 600px) {
+    .grid {
+        grid-template-columns: 1fr;
+    }
+
+    section {
+        padding: 35px 12px;
+    }
+}
